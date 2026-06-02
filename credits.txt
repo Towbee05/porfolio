@@ -8,4 +8,4 @@ Bootstrap
 http://getbootstrap.com/
 
 Images
-http://startupstockphotos.com/
+http://startupstockphotos.com/stimulus
